@@ -52,16 +52,22 @@ $ brew install clang-format
 ```
 
 次に，vimプラグインをインストールします．  
-自分の使っているプラグインマネージャーに合わせて，`kana/vim-operator-use`と`rhysd/vim-clang-format`をインストールしてください．  
+自分の使っているプラグインマネージャーに合わせて，`kana/vim-operator-use`と`rhysd/vim-clang-format`をインストールしてください．ここでは，プラグインマネージャーにVundleを用いています．
 
-Vundleの場合，`~/.vimrc`に以下を追記してください．  
+参考：[Vimにプラグインをインストールする入れ方【Vundleで管理・使い方】](https://howpon.com/20480)
+
+まず，以下のコマンドでvimの設定ファイルを開きます．
+```
+$ vim ~/.vimrc
+```
+設定ファイルを開いたら，以下を追記してください．  
 ```
 Plugin 'kana/vim-operator-use'
 Plugin 'rhysd/vim-clang-format'
 ```
 追記したら，ノーマルモードで`:PluginInstall`を入力します．これでプラグインのインストールが完了です．
 
-最後に，自動フォーマットの設定を，以下のように`~/.vimrc`に追記します．
+最後に，同じく設定ファイルに，以下のような自動フォーマットの設定を追記します．
 ```
 autocmd FileType cpp ClangFormatAutoEnable
 ```
