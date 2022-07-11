@@ -52,7 +52,7 @@ $ brew install clang-format
 ```
 
 次に，vimプラグインをインストールします．  
-自分の使っているプラグインマネージャーに合わせて，`kana/vim-operator-use`と`rhysd/vim-clang-format`をインストールしてください．ここでは，プラグインマネージャーにVundleを用いています．
+自分の使っているプラグインマネージャーに合わせて，`kana/vim-operator-use`と`rhysd/vim-clang-format`をインストールしてください．ここでは，プラグインマネージャーにVundleを用いた説明をします．
 
 参考：[Vimにプラグインをインストールする入れ方【Vundleで管理・使い方】](https://howpon.com/20480)
 
